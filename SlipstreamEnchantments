@@ -1,1 +1,43 @@
+/*Located in src/main/java/com/tiao/slipstream
+/
+
+
+
+
+package com.tiao.slipstream;
+
+import com.enchantlib.api.EnchantmentBuilder;
+import com.enchantlib.api.EnchantmentEntrypoint;
+import com.enchantlib.api.EnchantmentRegistrar;
+import com.enchantlib.api.TradeableEnchantmentsBuilder;
+import com.enchantlib.api.VillagerTradeRegistrar;
+
+public final class SlipstreamEnchantments implements EnchantmentEntrypoint {
+
+    public static final String ID = "slipstream:slipstream";
+
+    @Override
+    public void onRegisterEnchantments(EnchantmentRegistrar registrar) {
+        registrar.register(
+                EnchantmentBuilder.create(ID)
+                        .description("Slipstream")
+                        .supportedItems("#slipstream:slipstream_elytras")
+                        .primaryItems("#slipstream:slipstream_elytras")
+                        .weight(5)
+                        .maxLevel(3)
+                        .minCost(12, 10)
+                        .maxCost(32, 10)
+                        .anvilCost(4)
+                        .slots("chest")
+        );
+    }
+
+    @Override
+    public void onRegisterVillagerTrades(VillagerTradeRegistrar registrar) {
+        registrar.registerTradeableEnchantments(
+                TradeableEnchantmentsBuilder.create()
+                        .addEnchantments(ID)
+        );
+    }
+}
 
