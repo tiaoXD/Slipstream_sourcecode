@@ -1,0 +1,36 @@
+/*Located in src/main/resources
+/
+
+
+{
+  "schemaVersion": 1,
+  "id": "slipstream",
+  "version": "${version}",
+  "name": "Slipstream",
+  "icon": "assets/slipstream/icon.png",
+  "description": "Adds the Slipstream Elytra enchantment with vanilla and Monarch Elytra compatibility.",
+  "authors": ["Tiao"],
+  "license": "MIT",
+  "environment": "*",
+  "mixins": [
+    "slipstream.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.tiao.slipstream.SlipstreamMod"
+    ],
+    "enchantlib:enchantments": [
+      "com.tiao.slipstream.SlipstreamEnchantments"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "fabric-api": "*",
+    "enchantlib": "*",
+    "java": ">=25"
+  },
+  "suggests": {
+    "the_sift": ">=2.0.6"
+  }
+}
