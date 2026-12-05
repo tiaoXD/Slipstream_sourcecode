@@ -1,0 +1,16 @@
+/*Located in src/main/resources
+/
+
+
+
+
+{
+  "required": true,
+  "package": "com.tiao.slipstream.mixin",
+  "mixins": [
+    "FireworkRocketEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
