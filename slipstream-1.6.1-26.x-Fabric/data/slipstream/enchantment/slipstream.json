@@ -1,0 +1,11 @@
+{
+  "description": "Slipstream",
+  "supported_items": "#slipstream:slipstream_elytras",
+  "primary_items": "#slipstream:slipstream_elytras",
+  "weight": 5,
+  "max_level": 3,
+  "min_cost": { "base": 12, "per_level_above_first": 10 },
+  "max_cost": { "base": 32, "per_level_above_first": 10 },
+  "anvil_cost": 4,
+  "slots": ["chest"]
+}

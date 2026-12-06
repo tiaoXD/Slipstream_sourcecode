@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:elytra",
+    { "id": "the_sift:monarch_elytra", "required": false }
+  ]
+}
